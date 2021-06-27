@@ -35,3 +35,13 @@ chmod +x -R *
 ```
 
 As you can see, there are many arguments available which are covered on the skylobby launch arguments page.
+
+## Itch.io .toml files
+In order for itch to know what to execute when the launch button is pressed, you will nee a .toml file. There is a very lengthy rundown of how to set it up and what you can do with it over on the itch.io wiki https://itch.io/docs/itch/integrating/manifest.html
+
+But for purposes of this install method, we can get by with just this simple .toml file:
+```
+[[actions]]
+name = "Launch (SkyLobby)"
+path = "launch.bat"
+```
