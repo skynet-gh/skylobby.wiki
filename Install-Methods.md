@@ -16,6 +16,9 @@ And then spring data folder would look something like this:
 ## Splash Screens
 Skylobby supports splash screens, and it is recommended that you use one. Sometimes openjdk can take a little bit to initialize. Having a splash screen gives some feedback to the user that something is happening.
 
+Here is an example of a splash screen that might be appropriate:
+![Example Splash Screen](https://i.imgur.com/beNmDYr.png)
+
 ## Launching Skylobby
 You will need some way to invoke skylobby with arguments. There are multiple ways to do this, but for both windows and linux the most simplistic methods are to use batch files and shell scripts.
 
