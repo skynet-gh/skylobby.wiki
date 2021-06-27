@@ -20,11 +20,15 @@ Skylobby supports splash screens, and it is recommended that you use one. Someti
 You will need some way to invoke skylobby with arguments. There are multiple ways to do this, but for both windows and linux the most simplistic methods are to use batch files and shell scripts.
 
 Windows Batch file example:
-`"%cd%\OpenJDK16\bin\java.exe" -jar -splash:evoskylobbysplash.png "%cd%\skylobby-0.3.66-windows.jar" --spring-root "%cd%\springdata" --server-url "lobby.springrts.com:8200" --skylobby-root "%cd%" --chat-channel "evolution" --filter-battles "Evolution RTS" --window-maximized --css-file "slate.css" --replay-source "%cd%\springdata\demos" --no-update-check --music-dir "%cd%\lobbymusic" --music-volume "0.2"`
+```
+"%cd%\OpenJDK16\bin\java.exe" -jar -splash:evoskylobbysplash.png "%cd%\skylobby-0.3.66-windows.jar" --spring-root "%cd%\springdata" --server-url "lobby.springrts.com:8200" --skylobby-root "%cd%" --chat-channel "evolution" --filter-battles "Evolution RTS" --window-maximized --css-file "slate.css" --replay-source "%cd%\springdata\demos" --no-update-check --music-dir "%cd%\lobbymusic" --music-volume "0.2"
+```
 
 Linux Shell Script example:
-`#!/bin/bash
+```
+#!/bin/bash
 chmod +x -R *
-"./OpenJDK16/bin/java" -jar -splash:evoskylobbysplash.png "skylobby-0.3.66-linux.jar" --spring-root "./springdata/" --server-url "lobby.springrts.com:8200" --skylobby-root "./" --chat-channel "evolution" --filter-battles "Evolution RTS" --window-maximized --css-file "slate.css" --replay-source "./springdata/demos/" --no-update-check --music-dir "./lobbymusic/" --music-volume "0.2"`
+"./OpenJDK16/bin/java" -jar -splash:evoskylobbysplash.png "skylobby-0.3.66-linux.jar" --spring-root "./springdata/" --server-url "lobby.springrts.com:8200" --skylobby-root "./" --chat-channel "evolution" --filter-battles "Evolution RTS" --window-maximized --css-file "slate.css" --replay-source "./springdata/demos/" --no-update-check --music-dir "./lobbymusic/" --music-volume "0.2"
+```
 
 As you can see, there are many arguments available which are covered on the skylobby launch arguments page.
