@@ -4,7 +4,7 @@ skylobby is a desktop client for [Spring](https://springrts.com/) games.
 
 ## Installation
 
-Download the installer for your platform. Or you can try the `.jar` file, but you will need [Java 14+](https://adoptium.net/).
+[Download the installer for your platform from the latest release](https://github.com/skynet-gh/skylobby/releases). Or you can try the `.jar` file, but you will need [Java 14+](https://adoptium.net/).
 
 ### Windows
 
