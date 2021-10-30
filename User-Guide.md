@@ -37,3 +37,29 @@ so you can start the skylobby jar with, for example:
 ```
 java -server -Xmx2g -XX:+ExitOnOutOfMemoryError -XX:+DoEscapeAnalysis -XX:+UseCompressedOops -jar skylobby-0.7.4_windows.msi
 ```
+
+## Replays
+
+Once you have installed and started skylobby, you should see a window like this:
+
+[[images/settings.png]]
+
+You may want to point skylobby at your existing Spring install, so click the settings button in the bottom right. You should see a new window where you can set the Spring directory in the top left. For example for BAR:
+
+[[images/spring-dir.png]]
+
+Or set a directory manually with the button on the right. The Spring directory for BAR is `data/` within your BAR install.
+
+You can close the settings window. Now back on the main window, click one of the replays buttons:
+
+[[images/replays-buttons.png]]
+
+You should see a window like this:
+
+[[images/replays.png]]
+
+If you don't see any replays, click the Refresh button near the top. You might also have a file association for replays to skylobby, so you can open them and it should bring you to this view (replays are stored in the `demos/` folder in your Spring directory).
+
+Once you have replays loaded, select the one you want to watch. You should see panels for engine, game, and map indicating whether you have them or not. Click the buttons in these panels to resolve any missing resources.
+
+Once it is all green, you should see a Watch button to start the replay.
