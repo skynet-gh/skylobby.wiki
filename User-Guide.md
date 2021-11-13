@@ -1,5 +1,3 @@
-# User Guide
-
 skylobby is a desktop client for [Spring](https://springrts.com/) games.
 
 ## Installation
