@@ -38,17 +38,11 @@ java -server -Xmx2g -XX:+ExitOnOutOfMemoryError -XX:+DoEscapeAnalysis -XX:+UseCo
 
 ## Replays
 
-Once you have installed and started skylobby, you should see a window like this:
+Once you have installed and started skylobby, you should see a window asking you to set your Spring
+directory if you haven't already. You may want to point skylobby at your existing Spring install, if
+you have one.
 
-[[images/settings.png]]
-
-You may want to point skylobby at your existing Spring install, so click the settings button in the bottom right. You should see a new window where you can set the Spring directory in the top left. For example for BAR:
-
-[[images/spring-dir.png]]
-
-Or set a directory manually with the button on the right. The Spring directory for BAR is `data/` within your BAR install.
-
-You can close the settings window. Now back on the main window, click one of the replays buttons:
+Now back on the main window, click one of the replays buttons:
 
 [[images/replays-buttons.png]]
 

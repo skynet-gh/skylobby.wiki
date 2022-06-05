@@ -10,10 +10,6 @@ You will need to be able to extract `.7z` files, for example with [7-Zip](https:
 
 2. Extract engine archive into `engine` folder in your Spring directory. *The archives from GitHub Actions are `.zip` files with a `.7z` inside, so you need to extract twice!*
 
-Global Spring dir in Settings
-
-[[images/global-spring-dir.png]]
-
 Server Spring dir override on Welcome page
 
 [[images/server-spring-dir.png]]
