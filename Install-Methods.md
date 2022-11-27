@@ -42,7 +42,7 @@ As you can see, there are many arguments available which are covered below...
 ### SkyLobby Launch Arguments
 
 At the time of writing, all of the arguments can be found at:
-https://github.com/skynet-gh/skylobby/blob/master/src/clj/spring_lobby/main.clj#L26
+https://github.com/skynet-gh/skylobby/blob/master/src/clj/spring_lobby/main.clj#L32
 
 But here, is a list of the current arguments and what they do.
 
